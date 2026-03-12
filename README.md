@@ -1,2 +1,2 @@
-# Jegan-Ulaganathan
+#JeganUlaganathan.github.io
 Portfolio website
